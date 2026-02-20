@@ -1,0 +1,46 @@
+JORDAN PATEL
+jordan.patel@gmail.com | 555-321-9876 | Chicago, IL
+GitHub: github.com/jordanpatel | Portfolio: jordanpatel.dev
+
+OBJECTIVE
+Recent Computer Science graduate seeking a junior software engineering role. Passionate about building web applications and eager to grow in a collaborative team environment. US Citizen.
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Illinois at Chicago (UIC) | Graduated: May 2024 | GPA: 3.6
+
+Relevant Coursework: Data Structures, Algorithms, Web Development, Database Systems, Operating Systems, Software Engineering
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, Java, HTML/CSS, SQL
+Frameworks: React (basic), Node.js (basic), Django, Flask
+Databases: MySQL, SQLite, MongoDB (beginner)
+Tools: Git, VS Code, Postman, Linux
+Cloud: AWS basics (S3, EC2) - from coursework
+
+INTERNSHIP EXPERIENCE
+
+Software Engineering Intern | TechStartup Inc | Chicago, IL | Jun 2023 – Aug 2023
+- Built REST API endpoints in Python/Flask for user authentication module
+- Fixed 15+ bugs in React frontend improving user experience
+- Wrote unit tests achieving 70% code coverage for assigned modules
+- Participated in daily standups and sprint planning sessions
+
+ACADEMIC PROJECTS
+
+Campus Event App (Capstone Project)
+- Built full-stack web app using React + Node.js + MySQL for 500+ campus users
+- Implemented real-time notifications using WebSockets
+- Deployed on AWS EC2 with basic CI/CD using GitHub Actions
+
+Inventory Management System
+- Developed Django REST API with PostgreSQL for local small business
+- Created admin dashboard for stock tracking and reporting
+
+EXTRACURRICULAR
+- ACM Club Vice President (2022-2024)
+- HackIllinois participant - won Best Beginner Hack (2023)
+
+ADDITIONAL
+- Available immediately, open to relocation
+- Strong communication and teamwork skills from group projects

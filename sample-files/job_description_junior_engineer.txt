@@ -1,0 +1,44 @@
+Junior Software Engineer
+Company: GrowthTech Solutions
+Location: Chicago, IL (On-site)
+Salary: $70,000 – $90,000 + benefits
+
+ABOUT THE ROLE
+We are hiring a Junior Software Engineer to join our product team. This is a great opportunity for recent graduates or early-career engineers to grow their skills in a supportive environment with mentorship from senior engineers.
+
+RESPONSIBILITIES
+- Build and maintain features for our web application
+- Write clean, tested, and well-documented code
+- Participate in code reviews and learn from senior engineers
+- Fix bugs and improve application performance
+- Collaborate with product and design teams in agile sprints
+
+REQUIREMENTS
+- BS in Computer Science or related field (or equivalent experience)
+- 0-2 years of professional or internship experience
+- Proficiency in Python or JavaScript
+- Basic understanding of REST APIs
+- Experience with Git and version control
+- Familiarity with SQL databases
+- Strong communication skills and eagerness to learn
+- Must be authorized to work in the US
+
+NICE TO HAVE
+- Experience with React or any frontend framework
+- Exposure to cloud platforms (AWS, GCP, or Azure)
+- Personal projects or open source contributions
+- Internship experience at a tech company
+
+TECH STACK
+Backend: Python, Django, REST APIs
+Frontend: React, JavaScript
+Database: MySQL, PostgreSQL
+Tools: Git, Docker (basic), JIRA
+Cloud: AWS basics
+
+BENEFITS
+- Mentorship program with senior engineers
+- $1,000 learning & development budget
+- Health, dental, vision insurance
+- Flexible work hours
+- Clear growth path to mid-level engineer in 18-24 months

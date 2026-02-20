@@ -1,0 +1,37 @@
+Senior Full-Stack Engineer
+Company: TechNova Solutions
+Location: Austin, TX (Hybrid)
+Salary: $160,000 – $200,000 + equity
+
+ABOUT THE ROLE
+We are looking for a Senior Full-Stack Engineer to join our platform team. You will design and build scalable systems, lead technical decisions, and mentor junior engineers.
+
+RESPONSIBILITIES
+- Design and build backend services in Python (FastAPI/Django)
+- Build React/TypeScript frontend features
+- Lead architecture decisions for key platform features
+- Mentor junior engineers and conduct code reviews
+- Collaborate cross-functionally with product and design
+
+REQUIREMENTS
+- 5+ years software engineering experience
+- Strong Python backend development (FastAPI or Django)
+- Proficiency in React and TypeScript
+- PostgreSQL and Redis experience
+- AWS cloud experience
+- Docker and Kubernetes experience
+- Experience leading technical projects and teams
+- BS/MS in Computer Science or equivalent
+- Must be authorized to work in the US
+
+NICE TO HAVE
+- Microservices architecture experience
+- GraphQL experience
+- Open source contributions
+- CI/CD pipeline experience
+
+TECH STACK
+Backend: Python, FastAPI, Celery
+Frontend: React 18, TypeScript, Next.js
+Data: PostgreSQL, Redis, Elasticsearch
+Infrastructure: AWS, Kubernetes, Docker, Terraform

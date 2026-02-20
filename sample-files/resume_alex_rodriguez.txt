@@ -1,0 +1,40 @@
+ALEX RODRIGUEZ
+alex.rodriguez@email.com | (555) 456-7890 | New York, NY
+LinkedIn: linkedin.com/in/alexrodriguez | GitHub: github.com/alexrod
+
+PROFESSIONAL SUMMARY
+Data Scientist with 4 years of experience building machine learning models and data pipelines. Specialized in NLP, predictive analytics, and deploying ML models to production. Strong Python skills with hands-on experience in deep learning frameworks. US Permanent Resident authorized to work.
+
+TECHNICAL SKILLS
+Languages: Python, R, SQL, Scala
+ML/AI: TensorFlow, PyTorch, scikit-learn, Keras, Hugging Face, LangChain
+Data Engineering: Apache Spark, Airflow, dbt, Kafka
+Databases: PostgreSQL, MongoDB, Snowflake, BigQuery
+Cloud: AWS (SageMaker, S3, Lambda), GCP (Vertex AI, BigQuery)
+Tools: Docker, Git, Jupyter, MLflow, Weights & Biases
+
+WORK EXPERIENCE
+
+Data Scientist | AnalyticsCo | New York, NY | Jan 2022 – Present
+- Built NLP pipeline for customer sentiment analysis processing 500K+ reviews/day (accuracy: 91%)
+- Developed churn prediction model reducing customer loss by 22% ($3M annual savings)
+- Deployed 6 ML models to production using AWS SageMaker with automated retraining
+- Created real-time recommendation engine using collaborative filtering (CTR improved 35%)
+- Led A/B testing framework for model evaluation across product teams
+
+Junior Data Scientist | DataInsights LLC | Boston, MA | Aug 2020 – Dec 2021
+- Built regression models for sales forecasting with MAPE of 8.3%
+- Automated ETL pipelines using Apache Airflow reducing manual work by 60%
+- Conducted exploratory data analysis and statistical modeling for 10+ client projects
+
+EDUCATION
+M.S. Data Science | New York University | 2020
+B.S. Statistics | University of Michigan | 2018
+
+CERTIFICATIONS
+AWS Certified Machine Learning – Specialty (2023)
+Google Professional Data Engineer (2022)
+
+PROJECTS
+ResumeParser – Open source NLP tool for extracting structured data from resumes
+SentimentAPI – FastAPI-based sentiment analysis microservice (deployed on AWS)

@@ -1,0 +1,37 @@
+Senior Data Scientist
+Company: DataDriven Inc
+Location: New York, NY (Hybrid)
+Salary: $140,000 – $175,000 + bonus + equity
+
+ABOUT THE ROLE
+We are looking for a Senior Data Scientist to join our AI/ML team. You will build and deploy machine learning models that power our core product, work with large datasets, and drive data-driven decisions across the company.
+
+RESPONSIBILITIES
+- Design, build, and deploy ML models to production at scale
+- Build NLP pipelines for text classification, sentiment analysis, entity extraction
+- Collaborate with engineering to integrate models into product features
+- Lead A/B testing and model evaluation frameworks
+- Mentor junior data scientists
+- Communicate findings to non-technical stakeholders
+
+REQUIREMENTS
+- 4+ years of experience in data science or machine learning
+- Strong Python skills (pandas, numpy, scikit-learn, TensorFlow or PyTorch)
+- Experience deploying ML models to production (AWS SageMaker or similar)
+- Solid understanding of NLP techniques and models
+- Experience with SQL and large-scale data processing (Spark or similar)
+- Strong statistics and probability fundamentals
+- BS/MS in Computer Science, Statistics, Mathematics or related field
+- Must be authorized to work in the US
+
+NICE TO HAVE
+- Experience with LLMs and prompt engineering
+- MLflow or similar experiment tracking
+- Experience with real-time ML systems
+- Publications or open source contributions in ML
+
+TECH STACK
+ML: Python, TensorFlow, PyTorch, scikit-learn, Hugging Face
+Data: Apache Spark, Airflow, dbt, Snowflake
+Cloud: AWS (SageMaker, S3, Lambda)
+Experiment Tracking: MLflow, Weights & Biases

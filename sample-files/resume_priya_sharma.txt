@@ -1,0 +1,40 @@
+PRIYA SHARMA
+Email: priya.sharma@email.com | Phone: +1-555-123-4567
+Location: Austin, TX | LinkedIn: linkedin.com/in/priyasharma
+
+PROFESSIONAL SUMMARY
+Full-stack software engineer with 7 years of experience building scalable web applications and leading engineering teams. Expert in React, Python, and cloud infrastructure. Strong background in system design and mentoring junior engineers. US Citizen.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, TypeScript, SQL, Java
+Frontend: React.js, Next.js, Redux, Tailwind CSS, GraphQL
+Backend: FastAPI, Django, Flask, Node.js, REST APIs, Microservices
+Databases: PostgreSQL, MongoDB, Redis, Elasticsearch
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, ECS), Docker, Kubernetes, Terraform, CI/CD
+Tools: Git, JIRA, DataDog, Jest, Pytest, Celery
+
+WORK EXPERIENCE
+
+Senior Software Engineer | CloudBase Inc | Austin, TX | March 2020 – Present
+- Architected microservices migration serving 3M+ daily active users
+- Led team of 6 engineers, conducting weekly code reviews and technical planning
+- Built real-time analytics dashboard with React + WebSocket reducing support tickets 45%
+- Deployed AWS Lambda pipeline for async data processing (1M+ events/day)
+- Implemented Kubernetes-based auto-scaling cutting infrastructure costs by 30%
+
+Software Engineer | DataFlow Systems | San Francisco, CA | July 2017 – Feb 2020
+- Developed full-stack features for B2B SaaS platform (React, Django, PostgreSQL)
+- Integrated Stripe payments handling $8M+ annual transactions
+- Built Python ETL pipelines with Celery for large-scale data processing
+- Reduced API response time by 55% through Redis caching and query optimization
+
+EDUCATION
+M.S. Computer Science | University of Texas at Austin | 2017
+B.S. Computer Engineering | SUNY Stony Brook | 2015
+
+CERTIFICATIONS
+AWS Solutions Architect – Professional (2022)
+Certified Kubernetes Administrator (2023)
+
+PROJECTS
+OpenETL – Open source Python ETL framework (2.3k GitHub stars)
